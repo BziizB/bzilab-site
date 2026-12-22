@@ -3,22 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bzi Lab</title>
-<meta name="description" content="Bzi Lab — independent software experiments and AI tooling notes.">
+<title>Bzi Lab — Independent Software &amp; AI Tooling</title>
+<meta name="description" content="Bzi Lab is an independent software workshop building open-source AI tooling and market-data prototypes: pelican-bench, pm-complement-scanner, and funding-radar.">
+<link rel="canonical" href="https://bzilab.top/">
+<meta property="og:title" content="Bzi Lab — Independent Software &amp; AI Tooling">
+<meta property="og:description" content="Open-source AI tooling and market-data prototypes, built and maintained in the open.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bzilab.top/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Bzi Lab",
+  "url": "https://bzilab.top/",
+  "email": "bzi@bzilab.top",
+  "description": "Independent software workshop building open-source AI tooling and market-data prototypes.",
+  "sameAs": ["https://github.com/BziizB"]
+}
+</script>
 <style>
-  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; color: #1a1a1a; background: #fafafa; }
-  main { max-width: 640px; margin: 12vh auto; padding: 0 24px; }
-  h1 { font-size: 2rem; margin-bottom: 0.4em; }
-  p { line-height: 1.6; color: #444; }
-  footer { margin-top: 3em; font-size: 0.85rem; color: #888; }
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  .tagline { font-size: 1.05rem; opacity: .75; margin: 0 0 24px; }
+  .project { border: 1px solid rgba(128,128,128,.35); border-radius: 10px; padding: 16px 20px; margin: 14px 0; }
+  .project h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .project p { margin: 0 0 8px; }
+  .meta { font-size: .85rem; opacity: .7; }
+  a { color: inherit; }
+  footer { margin-top: 48px; font-size: .85rem; opacity: .65; }
 </style>
 </head>
 <body>
 <main>
   <h1>Bzi Lab</h1>
-  <p>Bzi Lab is a small independent workshop for software experiments, AI tooling, and market-data prototypes. This site is a placeholder while projects are being built.</p>
-  <p>Contact: <a href="mailto:bzi@bzilab.top">bzi@bzilab.top</a></p>
-  <footer>© 2026 Bzi Lab</footer>
+  <p class="tagline">An independent software workshop for AI tooling and market-data prototypes — built, tested, and maintained in the open.</p>
+
+  <h2>About</h2>
+  <p>Bzi Lab is a one-person lab run by Bzi Bardan. We build small, sharp tools that do one job well: evaluating large language models, scanning prediction markets for pricing gaps, and tracking funding-rate extremes in crypto perpetuals. Everything we ship is open source under the MIT license, with automated tests and continuous integration.</p>
+  <p>Our working style is simple: real data over hype, honest numbers in every README, and tools that stay read-only unless you explicitly ask them to act.</p>
+
+  <h2>Open-source projects</h2>
+
+  <div class="project">
+    <h3><a href="https://github.com/BziizB/pelican-bench">pelican-bench</a></h3>
+    <p>An automated benchmark for the famous “pelican riding a bicycle” LLM test. It sends the same prompt to any OpenAI-compatible model, renders the returned SVG to an image, scores it structurally (XML validity, element counts, circles, paths), and produces a single HTML report comparing images, scores, token usage, and latency side by side.</p>
+    <p class="meta">Python · MIT · 21 tests · streaming Responses API with non-streaming fallback</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/BziizB/pm-complement-scanner">pm-complement-scanner</a></h3>
+    <p>A read-only scanner for complementary pricing gaps in binary prediction markets. When YES and NO best asks sum to less than $1, buying both locks in the spread. The scanner sweeps active markets, pulls live order books, and ranks opportunities by after-fee edge and executable size.</p>
+    <p class="meta">Python (standard library only) · MIT · 10 tests · never places orders</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/BziizB/funding-radar">funding-radar</a></h3>
+    <p>A funding-rate radar for crypto perpetual futures. It pulls current funding rates across USDT perpetuals, converts them to annualized APR, sorts by absolute value, and flags extremes beyond a configurable threshold — the crowded-position signals traders actually watch.</p>
+    <p class="meta">Python · MIT · 80 tests · no API key required</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions, bug reports, and collaboration ideas are welcome:</p>
+  <ul>
+    <li>Email: <a href="mailto:bzi@bzilab.top">bzi@bzilab.top</a></li>
+    <li>GitHub: <a href="https://github.com/BziizB">github.com/BziizB</a></li>
+  </ul>
+
+  <footer>© 2026 Bzi Lab · bzilab.top</footer>
 </main>
 </body>
 </html>
